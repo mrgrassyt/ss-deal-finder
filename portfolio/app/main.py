@@ -7,6 +7,7 @@ from __future__ import annotations
 import hashlib
 import json
 import os
+import random
 import re
 import smtplib
 import threading
@@ -144,12 +145,13 @@ async def home(request: Request):
     feed.sort(key=lambda x: (x["when"], x["t"]), reverse=True)
     working = [n for n in public("now") if n.get("section") == "Working on"] or \
               [{"text": p["title"], "note": p.get("summary", "")} for p in projects if p.get("status") == "In Development"]
-    ranked = sorted(public("photo"), key=lambda i: (bool(i.get("featured")), i["created"]), reverse=True)
     site = settings()
+    photos = public("photo")
     shots = [{"href": f"/photos#p-{p['slug']}", "title": p.get("title") or "", "text": p.get("caption") or "", "img": p["image"],
-              "info": "|".join(x for x in (p.get("camera"), p.get("lens"), p.get("settings")) if x)} for p in ranked[:5]]
-    if site.get("portrait"):                      # a picture of you, uploaded in Settings, goes first
+              "info": "|".join(x for x in (p.get("camera"), p.get("lens"), p.get("settings")) if x)} for p in random.sample(photos, min(5, len(photos)))]
+    if site.get("portrait"):                      # a picture of you, uploaded in Settings, is always one of them
         shots = [{"href": "/about", "title": site.get("name") or "mrgrass", "text": "", "img": site["portrait"], "info": ""}] + shots[:4]
+        random.shuffle(shots)                     # a different picture opens the page on each visit
     camera = next((g.get("details") or g.get("name") for g in public("gear") if g.get("group") == "Camera"), "")
     numbers = {x["key"]: x for x in stats(site)}
     hero_stats = [numbers[k] for k in ("projects", "photos", "posts", "listings") if k in numbers][:3]
