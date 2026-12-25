@@ -1,0 +1,18 @@
+[
+ {
+  "key": "photo-riga-tuba",
+  "type": "photo",
+  "published": true,
+  "created": 1796099000.0,
+  "images": {
+   "image": "riga-tuba.jpg"
+  },
+  "data": {
+   "title": "Tuba on parade",
+   "caption": "A military band player with a silver tuba marching across the cobbles.",
+   "album": "Old Town",
+   "camera": "Nikon D610",
+   "featured": false
+  }
+ }
+]
