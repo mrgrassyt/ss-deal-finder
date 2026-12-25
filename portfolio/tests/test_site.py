@@ -306,3 +306,12 @@ def test_home_hero_is_fullscreen_with_photo_picker(anon):
     home = anon.get("/").text
     assert 'data-stage' in home and 'stage-hello' in home and 'Shoot.' in home and 'class="cut' not in home
     assert home.count('class="stage-slide') == home.count('aria-label="Show photo') or 'aria-label="Show photo' not in home
+
+
+def test_content_drop_can_hide_an_existing_item(admin, anon, tmp_path):
+    from app import importer
+    add(admin, "project", {"title": "Hide me", "summary": "soon gone"})
+    (tmp_path / "drop.json").write_text('[{"key": "h-1", "type": "project", "update": "hide-me", "published": false, "data": {}}]')
+    assert "Hide me" in anon.get("/projects").text
+    assert importer.run(main.db, main.MEDIA, tmp_path) == ["h-1"]
+    assert "Hide me" not in anon.get("/projects").text

@@ -2,7 +2,8 @@
 
 After an item has been imported it belongs to the dashboard. Editing or deleting it there is never undone by an update,
 because the key is remembered. Each file is a list of {"key", "type", "published", "images": {field: file or [files]}, "data": {...}}.
-An entry with "update": "<slug>" changes the named fields of an item that already exists (also once).
+An entry with "update": "<slug>" changes the named fields of an item that already exists (also once);
+"published": false on such an entry hides it from the public site.
 A drop of type "settings" changes only the site settings it names (it is applied once, like the rest).
 """
 from __future__ import annotations
@@ -58,7 +59,7 @@ def run(db, media_dir: Path, content_dir: Path) -> list[str]:
                 print(f"content drop {key}: {bad}", flush=True)
                 continue
             if target:
-                db.save(t, values, id_=target["id"], published=bool(target.get("published", True)))
+                db.save(t, values, id_=target["id"], published=bool(e.get("published", target.get("published", True))))
             else:
                 db.save(t, values, published=bool(e.get("published", True)), created=e.get("created"))
             done.add(key)

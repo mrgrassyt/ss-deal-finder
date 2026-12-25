@@ -1,0 +1,178 @@
+[
+ {
+  "key": "photo-oldtown-guild-alley",
+  "type": "photo",
+  "published": true,
+  "created": 1795900000.0,
+  "images": {
+   "image": "oldtown-guild-alley.jpg"
+  },
+  "data": {
+   "title": "Light at the end of the alley",
+   "caption": "A yellow building with pointed turrets, seen down a narrow alley kept in black and white.",
+   "album": "Old Town",
+   "camera": "Nikon D610",
+   "featured": true
+  }
+ },
+ {
+  "key": "photo-oldtown-peters-spire",
+  "type": "photo",
+  "published": true,
+  "created": 1795899940.0,
+  "images": {
+   "image": "oldtown-peters-spire.jpg"
+  },
+  "data": {
+   "title": "Spire between the walls",
+   "caption": "The green spire of St Peter's Church, framed by two dark walls.",
+   "album": "Old Town",
+   "camera": "Nikon D610",
+   "featured": false
+  }
+ },
+ {
+  "key": "photo-oldtown-colour-street",
+  "type": "photo",
+  "published": true,
+  "created": 1795899880.0,
+  "images": {
+   "image": "oldtown-colour-street.jpg"
+  },
+  "data": {
+   "title": "Colourful street",
+   "caption": "Yellow, red and green houses along a cobbled street under heavy clouds.",
+   "album": "Old Town",
+   "camera": "Nikon D610",
+   "featured": false
+  }
+ },
+ {
+  "key": "photo-oldtown-bunting-street",
+  "type": "photo",
+  "published": true,
+  "created": 1795899820.0,
+  "images": {
+   "image": "oldtown-bunting-street.jpg"
+  },
+  "data": {
+   "title": "Bunting and orange roofs",
+   "caption": "A cobbled street strung with little flags, leading to an arch under an orange roof.",
+   "album": "Old Town",
+   "camera": "Nikon D610",
+   "featured": false
+  }
+ },
+ {
+  "key": "photo-oldtown-armadillo",
+  "type": "photo",
+  "published": true,
+  "created": 1795899760.0,
+  "images": {
+   "image": "oldtown-armadillo.jpg"
+  },
+  "data": {
+   "title": "Armadillo",
+   "caption": "A bronze armadillo climbing up beside a red brick wall.",
+   "album": "Old Town",
+   "camera": "Nikon D610",
+   "featured": false
+  }
+ },
+ {
+  "key": "photo-oldtown-clock-tower-street",
+  "type": "photo",
+  "published": true,
+  "created": 1795899700.0,
+  "images": {
+   "image": "oldtown-clock-tower-street.jpg"
+  },
+  "data": {
+   "title": "Street to the clock tower",
+   "caption": "Decorated house fronts leading to a clock tower. The sky was replaced in editing.",
+   "album": "Old Town",
+   "camera": "Nikon D610",
+   "featured": false
+  }
+ },
+ {
+  "key": "photo-oldtown-white-church",
+  "type": "photo",
+  "published": true,
+  "created": 1795899640.0,
+  "images": {
+   "image": "oldtown-white-church.jpg"
+  },
+  "data": {
+   "title": "White church, blue car",
+   "caption": "A white church with a green spire at the end of a cobbled street, with a blue sports car crossing.",
+   "album": "Old Town",
+   "camera": "Nikon D610",
+   "featured": false
+  }
+ },
+ {
+  "key": "photo-oldtown-herder",
+  "type": "photo",
+  "published": true,
+  "created": 1795899580.0,
+  "images": {
+   "image": "oldtown-herder.jpg"
+  },
+  "data": {
+   "title": "Herder and the brick gable",
+   "caption": "The bust of Johann Gottfried Herder in front of a red brick gable.",
+   "album": "Old Town",
+   "camera": "Nikon D610",
+   "featured": false
+  }
+ },
+ {
+  "key": "photo-oldtown-gable-1727",
+  "type": "photo",
+  "published": true,
+  "created": 1795899520.0,
+  "images": {
+   "image": "oldtown-gable-1727.jpg"
+  },
+  "data": {
+   "title": "1727",
+   "caption": "A dark brick gable dated 1727, with gold details and a street lamp in front.",
+   "album": "Old Town",
+   "camera": "Nikon D610",
+   "featured": false
+  }
+ },
+ {
+  "key": "photo-oldtown-museum-corner",
+  "type": "photo",
+  "published": true,
+  "created": 1795899460.0,
+  "images": {
+   "image": "oldtown-museum-corner.jpg"
+  },
+  "data": {
+   "title": "Museum corner",
+   "caption": "The Museum of the History of Riga and Navigation beside a small yellow house.",
+   "album": "Old Town",
+   "camera": "Nikon D610",
+   "featured": false
+  }
+ },
+ {
+  "key": "photo-oldtown-yellow-row",
+  "type": "photo",
+  "published": true,
+  "created": 1795899400.0,
+  "images": {
+   "image": "oldtown-yellow-row.jpg"
+  },
+  "data": {
+   "title": "Long yellow row",
+   "caption": "A man walking along a street lined with a long row of yellow buildings.",
+   "album": "Old Town",
+   "camera": "Nikon D610",
+   "featured": false
+  }
+ }
+]
