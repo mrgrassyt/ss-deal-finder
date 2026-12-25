@@ -1,0 +1,210 @@
+[
+ {
+  "key": "photo-oldtown-church-walker",
+  "type": "photo",
+  "published": true,
+  "created": 1796000000.0,
+  "images": {
+   "image": "oldtown-church-walker.jpg"
+  },
+  "data": {
+   "title": "Under the orange roof",
+   "caption": "A man walking towards a white church tower and its orange roof, past a lit pub sign.",
+   "album": "Old Town",
+   "camera": "Nikon D610",
+   "featured": false
+  }
+ },
+ {
+  "key": "photo-oldtown-headlights",
+  "type": "photo",
+  "published": true,
+  "created": 1795999940.0,
+  "images": {
+   "image": "oldtown-headlights.jpg"
+  },
+  "data": {
+   "title": "Rain on black",
+   "caption": "Raindrops on the front of a black Challenger, with soft red brick behind.",
+   "album": "Old Town",
+   "camera": "Nikon D610",
+   "featured": false
+  }
+ },
+ {
+  "key": "photo-oldtown-green-roof",
+  "type": "photo",
+  "published": true,
+  "created": 1795999880.0,
+  "images": {
+   "image": "oldtown-green-roof.jpg"
+  },
+  "data": {
+   "title": "The green roof",
+   "caption": "A narrow cobbled street leading to a yellow house with a green roof and a lit shop.",
+   "album": "Old Town",
+   "camera": "Nikon D610",
+   "featured": false
+  }
+ },
+ {
+  "key": "photo-oldtown-flag-alley",
+  "type": "photo",
+  "published": true,
+  "created": 1795999820.0,
+  "images": {
+   "image": "oldtown-flag-alley.jpg"
+  },
+  "data": {
+   "title": "Alley with flags",
+   "caption": "A cobbled alley with old lamps, flags and a puddle.",
+   "album": "Old Town",
+   "camera": "Nikon D610",
+   "featured": false
+  }
+ },
+ {
+  "key": "photo-oldtown-canal-bridge",
+  "type": "photo",
+  "published": true,
+  "created": 1795999760.0,
+  "images": {
+   "image": "oldtown-canal-bridge.jpg"
+  },
+  "data": {
+   "title": "Canal bridge",
+   "caption": "A stone bridge over a canal, framed by bare branches and a willow.",
+   "album": "Autumn",
+   "camera": "Nikon D610",
+   "featured": false
+  }
+ },
+ {
+  "key": "photo-oldtown-peters-tower",
+  "type": "photo",
+  "published": true,
+  "created": 1795999700.0,
+  "images": {
+   "image": "oldtown-peters-tower.jpg"
+  },
+  "data": {
+   "title": "St Peter's tower",
+   "caption": "The tower of St Peter's Church with its gold clock. The sky was replaced in editing.",
+   "album": "Old Town",
+   "camera": "Nikon D610",
+   "featured": false
+  }
+ },
+ {
+  "key": "photo-oldtown-corner-1914",
+  "type": "photo",
+  "published": true,
+  "created": 1795999640.0,
+  "images": {
+   "image": "oldtown-corner-1914.jpg"
+  },
+  "data": {
+   "title": "1914",
+   "caption": "A dark stone corner building dated 1914. The sky was replaced in editing.",
+   "album": "Old Town",
+   "camera": "Nikon D610",
+   "featured": false
+  }
+ },
+ {
+  "key": "photo-oldtown-opera",
+  "type": "photo",
+  "published": true,
+  "created": 1795999580.0,
+  "images": {
+   "image": "oldtown-opera.jpg"
+  },
+  "data": {
+   "title": "National Opera",
+   "caption": "The Latvian National Opera with its columns, flags and gardens. The sky was replaced in editing.",
+   "album": "Old Town",
+   "camera": "Nikon D610",
+   "featured": false
+  }
+ },
+ {
+  "key": "photo-oldtown-tall-window",
+  "type": "photo",
+  "published": true,
+  "created": 1795999520.0,
+  "images": {
+   "image": "oldtown-tall-window.jpg"
+  },
+  "data": {
+   "title": "Tall window",
+   "caption": "Tall leaded windows set in old red brick.",
+   "album": "Old Town",
+   "camera": "Nikon D610",
+   "featured": false
+  }
+ },
+ {
+  "key": "photo-oldtown-orange-house",
+  "type": "photo",
+  "published": true,
+  "created": 1795999460.0,
+  "images": {
+   "image": "oldtown-orange-house.jpg"
+  },
+  "data": {
+   "title": "Orange house",
+   "caption": "An orange house at the end of a narrow cobbled street.",
+   "album": "Old Town",
+   "camera": "Nikon D610",
+   "featured": false
+  }
+ },
+ {
+  "key": "photo-oldtown-red-tower",
+  "type": "photo",
+  "published": true,
+  "created": 1795999400.0,
+  "images": {
+   "image": "oldtown-red-tower.jpg"
+  },
+  "data": {
+   "title": "Red church tower",
+   "caption": "A red and white church tower above the street. The sky was replaced in editing.",
+   "album": "Old Town",
+   "camera": "Nikon D610",
+   "featured": false
+  }
+ },
+ {
+  "key": "photo-oldtown-challenger",
+  "type": "photo",
+  "published": true,
+  "created": 1795999340.0,
+  "images": {
+   "image": "oldtown-challenger.jpg"
+  },
+  "data": {
+   "title": "Black Challenger",
+   "caption": "A wet black Challenger parked on cobblestones.",
+   "album": "Old Town",
+   "camera": "Nikon D610",
+   "featured": false
+  }
+ },
+ {
+  "key": "photo-oldtown-yellow-corner",
+  "type": "photo",
+  "published": true,
+  "created": 1795999280.0,
+  "images": {
+   "image": "oldtown-yellow-corner.jpg"
+  },
+  "data": {
+   "title": "Yellow corner",
+   "caption": "People crossing a cobbled corner in front of a bright yellow building.",
+   "album": "Old Town",
+   "camera": "Nikon D610",
+   "featured": false
+  }
+ }
+]
