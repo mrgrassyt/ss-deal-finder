@@ -1,0 +1,162 @@
+[
+ {
+  "key": "photo-riga-lantern-street",
+  "type": "photo",
+  "published": true,
+  "created": 1796100000.0,
+  "images": {
+   "image": "riga-lantern-street.jpg"
+  },
+  "data": {
+   "title": "Lantern street at night",
+   "caption": "People walking a wet cobbled street under orange lamps.",
+   "album": "Night",
+   "camera": "Nikon D610",
+   "featured": false
+  }
+ },
+ {
+  "key": "photo-riga-dome-street",
+  "type": "photo",
+  "published": true,
+  "created": 1796099940.0,
+  "images": {
+   "image": "riga-dome-street.jpg"
+  },
+  "data": {
+   "title": "Towards the Dome",
+   "caption": "People walking a cobbled street towards the Dome Cathedral tower.",
+   "album": "Old Town",
+   "camera": "Nikon D610",
+   "featured": false
+  }
+ },
+ {
+  "key": "photo-riga-dome-tree",
+  "type": "photo",
+  "published": true,
+  "created": 1796099880.0,
+  "images": {
+   "image": "riga-dome-tree.jpg"
+  },
+  "data": {
+   "title": "Dome and bare tree",
+   "caption": "The Dome Cathedral tower behind a bare tree. The sky was replaced in editing.",
+   "album": "Old Town",
+   "camera": "Nikon D610",
+   "featured": false
+  }
+ },
+ {
+  "key": "photo-riga-cafe-lights",
+  "type": "photo",
+  "published": true,
+  "created": 1796099820.0,
+  "images": {
+   "image": "riga-cafe-lights.jpg"
+  },
+  "data": {
+   "title": "Cafe lights",
+   "caption": "A corner cafe window lit by strings of bulbs at dusk.",
+   "album": "Night",
+   "camera": "Nikon D610",
+   "featured": false
+  }
+ },
+ {
+  "key": "photo-riga-golf",
+  "type": "photo",
+  "published": true,
+  "created": 1796099760.0,
+  "images": {
+   "image": "riga-golf.jpg"
+  },
+  "data": {
+   "title": "Grey Golf",
+   "caption": "A grey Volkswagen Golf beside a puddle with fallen leaves.",
+   "album": "Autumn",
+   "camera": "Nikon D610",
+   "featured": false
+  }
+ },
+ {
+  "key": "photo-riga-clock-spire",
+  "type": "photo",
+  "published": true,
+  "created": 1796099700.0,
+  "images": {
+   "image": "riga-clock-spire.jpg"
+  },
+  "data": {
+   "title": "Clock tower",
+   "caption": "A weathered white church tower with a gold clock. The sky was replaced in editing.",
+   "album": "Old Town",
+   "camera": "Nikon D610",
+   "featured": false
+  }
+ },
+ {
+  "key": "photo-riga-hotel-corner",
+  "type": "photo",
+  "published": true,
+  "created": 1796099640.0,
+  "images": {
+   "image": "riga-hotel-corner.jpg"
+  },
+  "data": {
+   "title": "Hotel on the corner",
+   "caption": "The turrets of Hotel Monika under a heavy sky.",
+   "album": "Old Town",
+   "camera": "Nikon D610",
+   "featured": false
+  }
+ },
+ {
+  "key": "photo-riga-glass-reflection",
+  "type": "photo",
+  "published": true,
+  "created": 1796099580.0,
+  "images": {
+   "image": "riga-glass-reflection.jpg"
+  },
+  "data": {
+   "title": "Old house, new glass",
+   "caption": "A brick and stone house reflected in a glass wall.",
+   "album": "Old Town",
+   "camera": "Nikon D610",
+   "featured": false
+  }
+ },
+ {
+  "key": "photo-riga-black-bmw",
+  "type": "photo",
+  "published": true,
+  "created": 1796099520.0,
+  "images": {
+   "image": "riga-black-bmw.jpg"
+  },
+  "data": {
+   "title": "Black BMW",
+   "caption": "A black BMW under trees, with branches reflected in the windscreen.",
+   "album": "Autumn",
+   "camera": "Nikon D610",
+   "featured": false
+  }
+ },
+ {
+  "key": "photo-riga-curved-corner",
+  "type": "photo",
+  "published": true,
+  "created": 1796099460.0,
+  "images": {
+   "image": "riga-curved-corner.jpg"
+  },
+  "data": {
+   "title": "Curved corner",
+   "caption": "A curved ochre building above a street corner. The sky was replaced in editing.",
+   "album": "Old Town",
+   "camera": "Nikon D610",
+   "featured": false
+  }
+ }
+]
