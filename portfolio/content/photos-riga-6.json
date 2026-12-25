@@ -1,0 +1,18 @@
+[
+ {
+  "key": "photo-riga-red-house-alley",
+  "type": "photo",
+  "published": true,
+  "created": 1796099100.0,
+  "images": {
+   "image": "riga-red-house-alley.jpg"
+  },
+  "data": {
+   "title": "Red house at the end",
+   "caption": "A narrow cobbled alley leading to a red and white house.",
+   "album": "Old Town",
+   "camera": "Nikon D610",
+   "featured": false
+  }
+ }
+]
